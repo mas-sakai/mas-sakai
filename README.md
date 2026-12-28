@@ -1,9 +1,4 @@
 # mas-sakai
-> Requirements → Specs → Systems → Market.
-
-Solo full-stack across edge, cloud, and UI.
-Building with AI agents as real workforce, not autocomplete.
-Interested in requirements engineering — the art of turning vague asks into shippable things.
 
 
 # Tech Stack
