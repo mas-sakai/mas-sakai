@@ -24,6 +24,7 @@
 ![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![AWS CDK](https://img.shields.io/badge/-AWS%20CDK-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![New Relic](https://img.shields.io/badge/-New%20Relic-1CE783?style=flat-square&logo=newrelic&logoColor=black)
 ![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![OpenSpec](https://img.shields.io/badge/-OpenSpec-000000?style=flat-square)
 ![AWS IoT](https://img.shields.io/badge/-AWS%20IoT%20Core%2FKVS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
